@@ -1,17 +1,17 @@
 # Eric Pacheco
 
-Product Owner at TD. After hours, I build and operate **EPDEV** — a personal AI agent
-platform running 24/7 on Claude Code: multi-agent orchestration, autonomous scheduled
-jobs, security gates on agent tool use, and a learning loop that turns failures into
-steering rules.
+**Solutions engineering · Applied AI · Technical account management** · [LinkedIn](https://www.linkedin.com/in/eric-pacheco-ep/)
 
-Path: chemical engineering → data analytics (UofT) → RPA → product → AI systems.
+When an automation fails, operators ask, “Have we seen this before, and what fixed it?” At TD, I built an AI workbench that brings incident history, runbooks and platform health together. After I demoed it at Innovation Week, colleagues started using it for daily investigations.
 
-## Featured work
+## [Fieldwork](https://eric-pacheco95.github.io/fieldwork-demos/)
 
-- [claude-workbench](https://github.com/Eric-Pacheco95/claude-workbench) — structured AI workflow harness for Claude Code (7-phase loop, reusable skills)
-- [claude-workbench-p](https://github.com/Eric-Pacheco95/claude-workbench-p) — Personal AI Brain starter kit: 35 skills, learning loops, steering rules, security
-- [jarvis-app](https://github.com/Eric-Pacheco95/jarvis-app) — TypeScript mission-control dashboard for an autonomous agent fleet
+I built three tools around questions that come up in customer conversations. Change the evidence and see what I’d recommend next. The browser demos and Node.js CLI run the same JavaScript checks on fictional data.
 
-The full platform runs in a private repo — personal data stays local by design; sovereignty
-is a feature. Happy to talk through the architecture: pacheco.eric.anthony@gmail.com
+[![Try receipt matching. Two receipts point to the same invoice, so the batch needs review.](https://raw.githubusercontent.com/Eric-Pacheco95/fieldwork-demos/main/fieldwork.png)](https://eric-pacheco95.github.io/fieldwork-demos/#receipts)
+
+- **[Receipt matching](https://eric-pacheco95.github.io/fieldwork-demos/#receipts)** · Can Finance close two invoices when both receipts belong to one?
+- **[Incident review](https://eric-pacheco95.github.io/fieldwork-demos/#incident)** · A retry succeeded. Is there enough evidence to tell the customer all 18 reports arrived?
+- **[Account priority](https://eric-pacheco95.github.io/fieldwork-demos/#accounts)** · Which customer gets the next call when a workaround becomes available?
+
+[Source code](https://github.com/Eric-Pacheco95/fieldwork-demos) · [Test cases](https://github.com/Eric-Pacheco95/fieldwork-demos/blob/main/review.test.js) · [Run locally](https://github.com/Eric-Pacheco95/fieldwork-demos#run-locally)
