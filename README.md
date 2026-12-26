@@ -4,14 +4,22 @@
 
 When an automation fails, operators ask, “Have we seen this before, and what fixed it?” At TD, I built an AI workbench that brings incident history, runbooks and platform health together. After I demoed it at Innovation Week, colleagues started using it for daily investigations.
 
-## [Fieldwork](https://eric-pacheco95.github.io/fieldwork-demos/)
+## The job says it succeeded. The customer has 13 of 18 reports.
 
-I built three tools around questions that come up in customer conversations. Change the evidence and see what I’d recommend next. The browser demos and Node.js CLI run the same JavaScript checks on fictional data.
+I built four projects around the questions I’d ask when a customer reports a delivery problem. Each demo runs in your browser with fictional data.
 
-[![Try receipt matching. Two receipts point to the same invoice, so the batch needs review.](https://raw.githubusercontent.com/Eric-Pacheco95/fieldwork-demos/main/fieldwork.png)](https://eric-pacheco95.github.io/fieldwork-demos/#receipts)
+**[Incident Intelligence](https://github.com/Eric-Pacheco95/incident-intelligence)** · Node.js, MCP, optional Ollama<br>
+Have we seen this before? [Search incidents and runbooks](https://eric-pacheco95.github.io/incident-intelligence/) and check the original source.
 
-- **[Receipt matching](https://eric-pacheco95.github.io/fieldwork-demos/#receipts)** · Can Finance close two invoices when both receipts belong to one?
-- **[Incident review](https://eric-pacheco95.github.io/fieldwork-demos/#incident)** · A retry succeeded. Is there enough evidence to tell the customer all 18 reports arrived?
-- **[Account priority](https://eric-pacheco95.github.io/fieldwork-demos/#accounts)** · Which customer gets the next call when a workaround becomes available?
+**[Integration Reliability Lab](https://github.com/Eric-Pacheco95/integration-reliability-lab)** · HTTP, Node.js, SQLite<br>
+Could a retry deliver the same event twice? [Resend a webhook](https://eric-pacheco95.github.io/integration-reliability-lab/) and follow it through a rate limit.
 
-[Source code](https://github.com/Eric-Pacheco95/fieldwork-demos) · [Test cases](https://github.com/Eric-Pacheco95/fieldwork-demos/blob/main/review.test.js) · [Run locally](https://github.com/Eric-Pacheco95/fieldwork-demos#run-locally)
+**[Agent Operations Console](https://github.com/Eric-Pacheco95/agent-operations-console)** · Python, SQLite<br>
+What does the agent plan to say? [Review the exact payload](https://eric-pacheco95.github.io/agent-operations-console/) and approve or reject it.
+
+**[Fieldwork](https://github.com/Eric-Pacheco95/fieldwork-demos)** · JavaScript, Node.js CLI<br>
+Can we confirm all 18 reports arrived? [Change the delivery evidence](https://eric-pacheco95.github.io/fieldwork-demos/#incident) and see when the recommendation changes. You can also try [matching receipts](https://eric-pacheco95.github.io/fieldwork-demos/#receipts) or [prioritizing accounts](https://eric-pacheco95.github.io/fieldwork-demos/#accounts).
+
+## Run the tools locally
+
+The three MIT-licensed tools include tests and setup examples. [Load your own incident records](https://github.com/Eric-Pacheco95/incident-intelligence#bring-your-own-records), [connect a webhook destination](https://github.com/Eric-Pacheco95/integration-reliability-lab#connect-a-producer-and-destination) or [add human review to a Python agent](https://github.com/Eric-Pacheco95/agent-operations-console#connect-your-own-agent).
